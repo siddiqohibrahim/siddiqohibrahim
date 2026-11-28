@@ -1,10 +1,8 @@
-# Hi, I'm Siddiqah Ibrahim 👋
+# Hello, welcome to my GitHub profile! 👋
 
-**Web & Full-Stack Developer**
+I'm glad you're here.
 
-Welcome to my GitHub profile! I'm glad you're here.
-
-I'm a Web & Full-Stack Developer passionate about building responsive websites and functional web applications that solve real-world problems.
+I'm Siddiqah Ibrahim, a Web & Full-Stack Developer passionate about building responsive websites and functional web applications that solve real-world problems.
 
 I enjoy turning ideas into practical digital solutions, working across frontend development, backend integration, database management, authentication and application functionality.
 
@@ -77,4 +75,4 @@ I'm always happy to connect with fellow developers, collaborate on meaningful pr
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/siddiqah-ibrahim-7b73043a6/)
 - **Portfolio:** [Visit my website](https://siddiqohibrahim.github.io/siddiqah-portfolio/)
 
-Thanks for stopping by! I hope you enjoy exploring my work.
+Thank you for stopping by. I hope you enjoy exploring my work!
